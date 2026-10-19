@@ -1,0 +1,1 @@
+PhotoCraft for Android is an unofficial community port of [PhotoCraft](https://github.com/storytold/photocraft), not made or supported by its developers or ArtCraft. · [Report a bug](https://github.com/morte2437/photocraft-android/issues/new/choose)
