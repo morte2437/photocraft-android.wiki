@@ -25,14 +25,16 @@ choice and a **light**:
 | Control | Default |
 |---|---|
 | **Pen button 1** (the side button nearest the tip; an S Pen's only button) | Right-click |
-| **Pen button 2** | Erase |
+| **Pen button 2** | Erase while held |
 | **Pen button 3** (pens with three side buttons, such as the Wacom Pro Pen 3) | Nothing |
-| **Eraser end** | Erase |
+| **Eraser end** | Erase while held |
 
 Each can be set to:
 
-- **Erase**: while held (or while the eraser end is in use) the pen erases; it switches to the
-  Eraser tool and back, like the eraser end.
+- **Erase while held**: while held (or while the eraser end is in use) the pen erases; it
+  switches to the Eraser tool and back, like the eraser end.
+- **Switch to Eraser and back**: one press switches to the Eraser, the next press back to the
+  tool you had. Handy for the S Pen, which can't draw with its button held down.
 - **Right-click**: press the button while the pen hovers to right-click under the tip, or hold it
   while touching down. See [Right-Click](Right-Click).
 - **Run a shortcut**: a press runs any shortcut (pick a preset or type one, such as `Ctrl+Z` or
