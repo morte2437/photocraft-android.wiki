@@ -25,6 +25,53 @@ Pinch, twist and pan all work at once, and the picture stays under your fingers.
 A lone finger waits a tenth of a second before it starts a stroke, so a second finger landing
 with it starts a gesture instead of a stray mark.
 
+## Trackpad cursor
+
+Off by default. Turn it on in **Window › Touch Input › Trackpad Cursor**.
+
+Your finger moves an **arrow cursor**, like a laptop trackpad, instead of touching things
+directly. The arrow stays on screen like a mouse pointer, so your fingertip never covers what
+you're pointing at: small buttons, menu items, or the spot you're painting.
+
+| Do this | What happens |
+|---|---|
+| Slide one finger anywhere | The arrow moves by the same amount, from wherever it is. It never jumps to your finger. |
+| Tap anywhere | Clicks where the arrow is |
+| Tap twice quickly | Double-clicks where the arrow is |
+| Hold one finger still | Right-clicks where the arrow is (a context menu, or the brush picker on the canvas) |
+| Tap, then touch again and drag | Holds the button down while you drag: **this is how you paint**, move a layer or drag a slider |
+| Tap, then touch again and hold still | Holds the button down where the arrow is |
+| Two fingers, arrow over the canvas | Pan, pinch to zoom and twist to rotate the canvas; quick two- and three-finger taps still undo and redo |
+| Two fingers, arrow over a panel or menu | Scroll it |
+
+Good to know:
+
+- **Hover works.** Moving the arrow over a menu or button highlights it, as with a mouse, so you
+  can see what you're about to tap.
+- **No stray dots.** A tap's click waits a quarter of a second in case you're starting a drag, so
+  a stroke doesn't begin with a dot.
+- **The pen still draws where it touches**, and the arrow jumps to the pen.
+- **The [Shortcut Pad](Shortcut-Pad)** works as usual: touching its keys never moves the arrow.
+- **Speed:** **Touch Input Settings… › Trackpad cursor › Speed** (0.5× to 3×). Higher moves the
+  arrow further for the same finger movement.
+- **Palm rejection** still applies: while the pen is near, fingers are ignored.
+
+## Finger pressure (experimental)
+
+In **Touch Input Settings… › Finger pressure**, fingers can paint heavier when you press harder.
+Screens can't feel how hard a finger presses, but a finger pressed harder flattens and touches
+more of the glass, so PhotoCraft uses the size of the touch instead.
+
+1. Tick **Press harder to paint heavier**.
+2. **Calibrate:** touch the box below it lightly, then press firmly. That sets what a light touch
+   and a firm press look like on your screen. Do it again any time.
+3. Paint with a brush that uses pressure (size or opacity set to Pen Pressure).
+
+The settings show what your screen reports for each touch (**pressure**, **size** and
+**contact** in pixels) and the pressure it gives. If the contact number barely changes when you
+press harder, finger pressure won't be useful on that screen. Some screens don't report the size
+of a touch at all; a message says so. It works with the trackpad cursor off or on.
+
 ## Palm rejection
 
 On by default (**Window › Touch Input › Palm Rejection**). While the pen is touching or hovering
@@ -54,6 +101,9 @@ Hold a finger still on a button, tab, panel or layer for a moment to right-click
 **Window › Touch Input › Touch Input Settings…**:
 
 - **One finger on the canvas**: draw, move the canvas, or nothing.
+- **Trackpad cursor**: on or off, and its speed. See [Trackpad cursor](#trackpad-cursor).
+- **Finger pressure (experimental)**: on or off, the live readout and the calibration box. See
+  [Finger pressure](#finger-pressure-experimental).
 - **Two fingers on the canvas**: drag to move, pinch to zoom, twist to rotate (each on or off).
 - **Taps on the canvas**: the shortcut for the two-finger and three-finger taps.
 - **Palm rejection**.

@@ -18,7 +18,13 @@ OpenRaster import.
 
 ## Good to know
 
-- **Save often.** Crash-recovery autosave isn't available on Android yet.
+- **Autosave:** with **Preferences › File Handling › Automatically Save Recovery Information**
+  on (the default), unsaved work is saved for recovery every few minutes and a few seconds after
+  you stop making changes. If Android closes the app in the background, your work comes back the
+  next time you open it. It's a safety net, not a save: still save your files.
+- **Settings backup:** your preferences, brushes and presets, Shortcut Pad and Touch Input
+  settings are included in Android's app backup, so they should come back if you reinstall the
+  app. Updating always keeps them.
 - Some apps (such as Downloads on some devices) show a saved file without its extension. The file
   is still in the format you chose.
 - Commands that ask for a folder (such as loading video frames as layers) aren't supported; pick

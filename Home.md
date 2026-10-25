@@ -19,6 +19,8 @@ touch screen and a pen need.
 | Shortcut Pad | Touch keys and a spin wheel on the screen edge, like a pen tablet's ExpressKeys | [Shortcut Pad](Shortcut-Pad) |
 | Full screen | Three steps from the pad: keep the tool bars, canvas only, back | [Full Screen](Full-Screen) |
 | Touch input | Pinch, twist, pan, two- and three-finger taps, palm rejection, swipe scrolling | [Touch Input](Touch-Input) |
+| Trackpad cursor | Your finger moves an arrow like a laptop trackpad, so it never covers what you point at | [Touch Input](Touch-Input#trackpad-cursor) |
+| Finger pressure | Experimental: press harder with a finger to paint heavier | [Touch Input](Touch-Input#finger-pressure-experimental) |
 | Right-click | Hold a finger still, press a pen button, or use a mouse | [Right-Click](Right-Click) |
 | Pen support | Pressure, tilt, eraser end, smooth curves, and settings for each pen button | [Pen Support](Pen-Support) |
 | Phone layout | Panels in an icon rail, dialogs that fit, a swipeable top bar | [Phone Layout](Phone-Layout) |
@@ -34,8 +36,9 @@ Something not working? See **[Troubleshooting](Troubleshooting)** or
 Most of what the port adds lives in a few places:
 
 - **Window › Shortcut Pad**: show or hide the pad, choose its side, **Shortcut Pad Settings…**
-- **Window › Touch Input**: what one finger does, palm rejection, **Touch Input Settings…**
-  (gestures, taps, right-click and pen buttons)
+- **Window › Touch Input**: what one finger does, the trackpad cursor, palm rejection,
+  **Touch Input Settings…** (gestures, taps, trackpad speed, finger pressure, right-click and
+  pen buttons)
 - **Window › Layout**: Automatic, Phone or Tablet
 - **Type › Import Font…**
 - **Help › Check for Updates…** and **Check for Updates at Startup**

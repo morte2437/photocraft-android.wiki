@@ -39,6 +39,20 @@ centred. A dialog taller than the screen scrolls, so **OK**, **Cancel** and **Ap
 be reached. In Preferences, the section list becomes a menu at the top and each label sits above
 its setting.
 
+### Previews stay in view
+
+Dialogs you judge on the canvas (**Layer Style**, adjustments such as Curves or Levels, and
+filters) sit at the bottom of the screen, at most 40% of its height, instead of covering the
+middle. While one is open:
+
+- the image moves up into the space above the dialog (and goes back when you close it, unless you
+  zoomed or panned meanwhile);
+- an open panel (Layers, say) steps aside, and comes back afterwards;
+- only the middle of the dialog scrolls, so its title and **OK** / **Cancel** stay on screen.
+
+**New Document** fits a phone held upright: the categories wrap, the presets take the full width
+with Preset Details below them, and the keyboard doesn't pop up until you tap the name.
+
 ### A swipeable top bar
 
 When the options bar (the tool's settings along the top) is wider than the screen, swipe it
@@ -55,3 +69,4 @@ The [Shortcut Pad](Shortcut-Pad) is 56 points wide instead of 72.
 - Set **Window › Touch Input** to **Finger Moves Canvas** if you draw with a pen and want one
   finger to move around.
 - Hold a finger still to [right-click](Right-Click).
+- Small buttons hard to hit with a finger? Try the [trackpad cursor](Touch-Input#trackpad-cursor).
