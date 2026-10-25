@@ -41,20 +41,31 @@ you're pointing at: small buttons, menu items, or the spot you're painting.
 | Hold one finger still | Right-clicks where the arrow is (a context menu, or the brush picker on the canvas) |
 | Tap, then touch again and drag | Holds the button down while you drag: **this is how you paint**, move a layer or drag a slider |
 | Tap, then touch again and hold still | Holds the button down where the arrow is |
-| Two fingers, arrow over the canvas | Pan, pinch to zoom and twist to rotate the canvas; quick two- and three-finger taps still undo and redo |
-| Two fingers, arrow over a panel or menu | Scroll it |
+| Two fingers moving together, arrow over the canvas | Pan, pinch to zoom and twist to rotate the canvas |
+| Two fingers moving together, arrow over a panel or menu | Scroll it |
+| Quick two- or three-finger tap on the canvas | Undo or redo (or their shortcuts), as without the cursor |
 
 Good to know:
 
 - **Hover works.** Moving the arrow over a menu or button highlights it, as with a mouse, so you
   can see what you're about to tap.
-- **No stray dots.** A tap's click waits a quarter of a second in case you're starting a drag, so
-  a stroke doesn't begin with a dot.
+- **Clicks:** over menus, panels and buttons a tap clicks at once. On the canvas the click waits a
+  quarter of a second in case you're starting a drag, so a stroke doesn't begin with a dot.
 - **The pen still draws where it touches**, and the arrow jumps to the pen.
 - **The [Shortcut Pad](Shortcut-Pad)** works as usual: touching its keys never moves the arrow.
 - **Speed:** **Touch Input Settings… › Trackpad cursor › Speed** (0.5× to 3×). Higher moves the
   arrow further for the same finger movement.
 - **Palm rejection** still applies: while the pen is near, fingers are ignored.
+
+### Extra options
+
+In **Touch Input Settings… › Trackpad cursor**. All are **off** until you turn them on:
+
+| Option | What it does |
+|---|---|
+| **Acceleration** | Quick swipes move the arrow further (up to 2.5 times), so it crosses the screen in one swipe; slow, careful moves stay one to one. |
+| **Rest one finger and move another to hold the button** | Keep one finger still on the screen and move another: the button is held while it moves, so you can paint or drag without tap-then-drag. Lift either finger to let go. With this on, a pinch on the canvas with one finger kept still drags instead of zooming, so pinch with both fingers. |
+| **Two-finger tap right-clicks** | A quick two-finger tap right-clicks where the arrow is, instead of undoing. |
 
 ## Finger pressure (experimental)
 
@@ -101,7 +112,8 @@ Hold a finger still on a button, tab, panel or layer for a moment to right-click
 **Window › Touch Input › Touch Input Settings…**:
 
 - **One finger on the canvas**: draw, move the canvas, or nothing.
-- **Trackpad cursor**: on or off, and its speed. See [Trackpad cursor](#trackpad-cursor).
+- **Trackpad cursor**: on or off, its speed, acceleration, resting a finger to hold the button,
+  and two-finger tap to right-click. See [Trackpad cursor](#trackpad-cursor).
 - **Finger pressure (experimental)**: on or off, the live readout and the calibration box. See
   [Finger pressure](#finger-pressure-experimental).
 - **Two fingers on the canvas**: drag to move, pinch to zoom, twist to rotate (each on or off).
