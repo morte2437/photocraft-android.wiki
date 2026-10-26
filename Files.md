@@ -24,8 +24,24 @@ OpenRaster import.
   next time you open it. It's a safety net, not a save: still save your files.
 - **Settings backup:** your preferences, brushes and presets, Shortcut Pad and Touch Input
   settings are included in Android's app backup, so they should come back if you reinstall the
-  app. Updating always keeps them.
+  app. Updating always keeps them. To keep your own copy, see
+  [Export and import settings](#export-and-import-settings).
 - Some apps (such as Downloads on some devices) show a saved file without its extension. The file
   is still in the format you chose.
 - Commands that ask for a folder (such as loading video frames as layers) aren't supported; pick
   the files themselves.
+
+## Export and import settings
+
+Keep a copy of your setup, move it to another device, or share it with someone:
+
+- **Edit › Preferences › Export Settings…** saves one file, `PhotoCraft Settings.zip`, wherever you
+  pick (Downloads, a cloud folder…). It holds your preferences, brushes and other presets (brush
+  tips included), Shortcut Pad, Touch Input and layout settings, and the fonts you imported with
+  Type › Import Font….
+- **Edit › Preferences › Import Settings…** opens one. Then close PhotoCraft (**File › Exit**) and
+  open it again: the settings are used from the next start.
+
+Importing replaces your preferences, presets and Shortcut Pad, Touch Input and layout settings
+with the ones in the file, and adds its fonts to yours. Documents are never in the file. Only a
+settings file PhotoCraft exported can be imported.

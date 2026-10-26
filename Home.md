@@ -41,6 +41,8 @@ Most of what the port adds lives in a few places:
   pen buttons)
 - **Window › Layout**: Automatic, Phone or Tablet
 - **Type › Import Font…**
+- **Edit › Preferences › Export Settings… / Import Settings…**: save or load all your settings
+  ([Files](Files#export-and-import-settings))
 - **Help › Check for Updates…** and **Check for Updates at Startup**
 
 All of these are kept between launches.
