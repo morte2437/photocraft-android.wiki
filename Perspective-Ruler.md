@@ -31,8 +31,9 @@ symmetry button (on a phone, swipe the options bar to reach it).
 - **Highlighted:** strokes snap to the ruler.
 - **Not highlighted:** you draw freely, and the ruler's lines dim.
 
-**Shift** also draws freely while held, and **View › Perspective Ruler › Snap to Perspective**
-does the same as the button.
+**View › Perspective Ruler › Snap to Perspective** does the same as the button. Holding
+**Shift** while you draw doesn't draw freely: it gives Photoshop's straight lines at 45° steps
+instead of the ruler's directions.
 
 ## Moving vanishing points
 
