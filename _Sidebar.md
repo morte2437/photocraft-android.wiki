@@ -10,6 +10,7 @@
 - [Right-Click](Right-Click)
 - [Pen Support](Pen-Support)
 - [Phone Layout](Phone-Layout)
+- [Perspective Ruler](Perspective-Ruler)
 - [Keyboards](Keyboards)
 - [Files](Files)
 - [Fonts](Fonts)

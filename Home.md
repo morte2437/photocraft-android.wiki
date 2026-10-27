@@ -24,6 +24,7 @@ touch screen and a pen need.
 | Right-click | Hold a finger still, press a pen button, or use a mouse | [Right-Click](Right-Click) |
 | Pen support | Pressure, tilt, eraser end, smooth curves, and settings for each pen button | [Pen Support](Pen-Support) |
 | Phone layout | Panels in an icon rail, dialogs that fit, a swipeable top bar | [Phone Layout](Phone-Layout) |
+| Perspective ruler | 1-, 2- and 3-point perspective rulers that strokes snap to, like Clip Studio | [Perspective Ruler](Perspective-Ruler) |
 | Keyboards | Hardware shortcuts and the on-screen keyboard | [Keyboards](Keyboards) |
 | Files | Open, save, Open with and Share through Android's file picker | [Files](Files) |
 | Fonts | Your tablet's fonts, and importing your own | [Fonts](Fonts) |
