@@ -39,8 +39,9 @@ you're pointing at: small buttons, menu items, or the spot you're painting.
 | Tap anywhere | Clicks where the arrow is |
 | Tap twice quickly | Double-clicks where the arrow is |
 | Hold one finger still | Right-clicks where the arrow is (a context menu, or the brush picker on the canvas) |
-| Tap, then touch again and drag | Holds the button down while you drag: **this is how you paint**, move a layer or drag a slider |
-| Tap, then touch again and hold still | Holds the button down where the arrow is |
+| Tap, then touch again and drag | Over the canvas or something that drags (a slider, a layer row): holds the button down while you drag. **This is how you paint**, move a layer or drag a slider. A ring at the arrow's tip shows while the button is held. |
+| Tap a button or tool, then touch again and slide | Just moves the arrow, however quickly you touch again, so you can pick a tool and move straight on |
+| Tap, then touch again and hold still | Over the canvas or something that drags: holds the button down where the arrow is |
 | Two fingers moving together, arrow over the canvas | Pan, pinch to zoom and twist to rotate the canvas |
 | Two fingers moving together, arrow over a panel or menu | Scroll it |
 | Quick two- or three-finger tap on the canvas | Undo or redo (or their shortcuts), as without the cursor |
@@ -51,6 +52,8 @@ Good to know:
   can see what you're about to tap.
 - **Clicks:** over menus, panels and buttons a tap clicks at once. On the canvas the click waits a
   quarter of a second in case you're starting a drag, so a stroke doesn't begin with a dot.
+- **Dragging only starts where something drags.** After a tap on a button, menu item or tool,
+  the next touch moves the arrow; it never drags from the button (changed in 0.16.0-3).
 - **The pen still draws where it touches**, and the arrow jumps to the pen.
 - **The [Shortcut Pad](Shortcut-Pad)** works as usual: touching its keys never moves the arrow.
 - **Speed:** **Touch Input Settings… › Trackpad cursor › Speed** (0.5× to 3×). Higher moves the
