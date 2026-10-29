@@ -16,6 +16,10 @@ Multi-touch gestures, palm rejection and touch-friendly scrolling. Quick switche
 
 Pinch, twist and pan all work at once, and the picture stays under your fingers.
 
+**In Liquify** (Filter › Liquify), the same two-finger gestures pan and pinch-zoom Liquify's
+preview instead of the canvas behind it, and a quick two-finger tap undoes the last Liquify
+stroke. The preview doesn't rotate (new in 0.16.0-4).
+
 **What one finger does** (Window › Touch Input):
 
 - **Finger Draws**: a finger paints and clicks like the pen.

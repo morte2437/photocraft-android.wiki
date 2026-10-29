@@ -58,6 +58,14 @@ with Preset Details below them, and the keyboard doesn't pop up until you tap th
 When the options bar (the tool's settings along the top) is wider than the screen, swipe it
 sideways to see the rest.
 
+### Room for the front camera
+
+On phones with a punch-hole camera or a notch, the menu bar and the options bar split around
+the camera, so no menu or control sits under it. The menu titles move a little closer together
+so they all still fit. When you swipe the options bar, the gap moves with it, and a control that
+slides under the camera comes back out as you keep swiping. Turned sideways, only these two bars
+split; the camera may sit beside the tool bar or the Shortcut Pad (new in 0.16.0-4).
+
 ### A slimmer Shortcut Pad
 
 The [Shortcut Pad](Shortcut-Pad) is 56 points wide instead of 72.
