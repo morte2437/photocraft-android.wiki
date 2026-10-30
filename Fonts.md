@@ -16,5 +16,6 @@ The Type tool's font list includes:
 Imported fonts are kept inside the app and load every time it starts. Files that aren't fonts are
 skipped with a message.
 
-Tip: when the font list opens, the on-screen keyboard stays closed; tap the search box when you
-want to search for a font.
+Tip: the font name in the Type tool's options bar is also a search box. Open the list with its
+arrow to browse (the on-screen keyboard stays closed), or tap the name and type part of a font's
+name to narrow the list (new in 0.17.0-1).
