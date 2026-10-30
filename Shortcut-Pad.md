@@ -4,6 +4,9 @@ A slim strip on the left or right edge of the screen with touch keys and a spin 
 ExpressKeys and Touch Ring on a pen tablet. It lets you undo, pan, zoom, change brush size and
 hold modifier keys without a keyboard.
 
+It runs from just below the options bar to the bottom of the screen, so the menu bar and the
+options bar keep the full width (new in 0.16.0-5).
+
 <img src="https://raw.githubusercontent.com/morte2437/photocraft-android/android-port/docs/images/android-shortcut-pad-closeup.png" width="210" alt="The Shortcut Pad: Undo and Redo keys, the wheel set to Zoom, Alt and Pan keys">
 
 From top to bottom it has: keys above the wheel, the wheel, keys below it, the

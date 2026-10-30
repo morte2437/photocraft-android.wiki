@@ -61,10 +61,24 @@ sideways to see the rest.
 ### Room for the front camera
 
 On phones with a punch-hole camera or a notch, the menu bar and the options bar split around
-the camera, so no menu or control sits under it. The menu titles move a little closer together
-so they all still fit. When you swipe the options bar, the gap moves with it, and a control that
-slides under the camera comes back out as you keep swiping. Turned sideways, only these two bars
-split; the camera may sit beside the tool bar or the Shortcut Pad (new in 0.16.0-4).
+the camera, so no menu or control sits under it. When you swipe either bar, the gap moves with
+it, and a control that slides under the camera comes back out as you keep swiping. Moving the
+Shortcut Pad to the other side, or hiding it, splits the bars again where they are now. Turned
+sideways, only these two bars split; the camera may sit beside the tool bar or the Shortcut Pad.
+
+### Rounded corners
+
+On phones with rounded screen corners (Android 12 or later), a control that would sit in a
+corner's curve moves in from it, and the Shortcut Pad's top and bottom keys move away from the
+corners. Only what's in a corner moves; the edges of the screen are still used. At the far end
+of the menu bar and the options bar there's a little extra room to swipe the last item out of
+the corner (new in 0.16.0-5).
+
+### A menu bar that scrolls
+
+On a phone the menu bar keeps its normal spacing. When the menus don't all fit, swipe the menu
+bar sideways to reach the rest, as with the options bar. A tap still opens a menu (new in
+0.16.0-5).
 
 ### A slimmer Shortcut Pad
 
