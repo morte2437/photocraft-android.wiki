@@ -8,8 +8,27 @@ Movink and other Wacom displays) and USI pens.
 - **Pressure** drives brush size, opacity and flow through the brush's Pen Pressure settings, as
   on the desktop. **Preferences › Tools › Use Tablet Pressure** and the pressure curve apply.
 - **Tilt** drives the brush's Pen Tilt settings.
+- **The built-in brushes are set up for a pen:** pressure sets the size of every one except the
+  stamp-style effects (Spatter, Stipple, Confetti, Sparkle, Foliage, Halftone Dots and the
+  texture brushes). Pencils, chalk, charcoal, pastel, crayon, calligraphy and bristle brushes
+  lean with the pen (Brush Projection): tilt it to shade with the side of the tip (new in
+  0.16.0-6).
 - **The eraser end**: turn the pen over and it switches to the Eraser tool; turn it back and your
   previous tool returns. (You can change what the eraser end does, below.)
+
+## Brush cursor while hovering
+
+Hold the pen just above the screen and the brush outline follows it, showing where the brush
+will land and how big it is. Menus and buttons highlight under a hovering pen, as they do under a
+mouse (new in 0.16.0-6).
+
+## Low latency ink (experimental)
+
+**Window › Touch Input Settings… › Pen › Low latency ink**, off by default (Android 10 or
+later). While you draw with the Brush or Pencil, a plain line in the brush colour is drawn
+straight to the screen from each pen sample, ahead of the app's own frame, so the line keeps up
+with the pen tip. When you lift the pen the real stroke replaces it. For now a soft brush shows a
+hard line until you lift, and the line doesn't apply smoothing (new in 0.16.0-6).
 
 ## Smooth curves
 
@@ -60,5 +79,4 @@ While the pen is touching or near the screen, fingers and palms are ignored. See
 
 ## Not supported yet
 
-- **Hover cursor:** the brush outline doesn't follow the pen while it hovers.
 - **Barrel rotation** (Wacom Art Pen): Android has no standard way to report it.
